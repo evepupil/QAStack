@@ -9,6 +9,7 @@ import { BlogPost } from '@/lib/blogs';
 import { searchAll } from '@/lib/search';
 import { highlightText } from '@/lib/highlight';
 import { cn } from '@/lib/utils';
+import { getTranslations } from '@/lib/translations';
 
 interface SearchDialogProps {
   isOpen: boolean;
@@ -32,6 +33,7 @@ interface SearchDialogProps {
 type ResultItem = { type: 'tool'; item: Tool } | { type: 'blog'; item: BlogPost };
 
 export function SearchDialog({ isOpen, onClose, tools, blogs, locale, translations }: SearchDialogProps) {
+  const t = getTranslations(locale);
   const [query, setQuery] = useState('');
   const [debouncedQuery, setDebouncedQuery] = useState('');
   const [toolResults, setToolResults] = useState<Tool[]>([]);
@@ -129,6 +131,8 @@ export function SearchDialog({ isOpen, onClose, tools, blogs, locale, translatio
         return 'bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400';
       case 'freemium':
         return 'bg-purple-100 text-purple-700 dark:bg-purple-900/30 dark:text-purple-400';
+      case 'source-available':
+        return 'bg-amber-100 text-amber-700 dark:bg-amber-900/30 dark:text-amber-400';
       default:
         return 'bg-gray-100 text-gray-700 dark:bg-gray-800 dark:text-gray-400';
     }
@@ -224,7 +228,7 @@ export function SearchDialog({ isOpen, onClose, tools, blogs, locale, translatio
                               {highlightText(tool.title, query)}
                             </h4>
                             <span className={cn("text-xs px-2 py-0.5 rounded-full shrink-0", getPricingColor(tool.pricing))}>
-                              {tool.pricing}
+                              {t.tools[tool.pricing]}
                             </span>
                           </div>
                           <p className="text-sm text-muted-foreground line-clamp-1">
