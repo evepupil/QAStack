@@ -1076,5 +1076,20 @@
       "ai-insights",
       "performance"
     ]
+  },
+  {
+    "slug": "agent-qa",
+    "title": "Agent QA",
+    "logo": "https://github.com/vostride.png",
+    "affiliateLink": "https://github.com/vostride/agent-qa",
+    "pricing": "source-available",
+    "category": "web-automation",
+    "description": "AI testing agent for natural-language web, mobile, and desktop QA flows, producing reviewable steps, screenshots, and results. FSL-1.1-ALv2 source available; each release converts to Apache-2.0 after two years. Agent QA charges no software fee for permitted use, while configured providers may charge separately.",
+    "tags": [
+      "ai-testing",
+      "e2e-testing",
+      "mobile-testing",
+      "test-reports"
+    ]
   }
 ]

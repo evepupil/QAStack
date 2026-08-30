@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { cn } from '@/lib/utils';
 import type { Tool } from '@/lib/tools';
 import type { Locale } from '@/lib/i18n';
+import { getTranslations } from '@/lib/translations';
 
 interface ToolCardProps {
   tool: Tool;
@@ -11,10 +12,12 @@ interface ToolCardProps {
 }
 
 export function ToolCard({ tool, locale, className }: ToolCardProps) {
+  const t = getTranslations(locale);
   const pricingColors = {
     free: 'bg-emerald-50 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-400',
     paid: 'bg-blue-50 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400',
     freemium: 'bg-purple-50 text-purple-700 dark:bg-purple-900/30 dark:text-purple-400',
+    'source-available': 'bg-amber-50 text-amber-700 dark:bg-amber-900/30 dark:text-amber-400',
   };
 
   const primaryTag = tool.tags[0] || 'DevTools';
@@ -44,7 +47,7 @@ export function ToolCard({ tool, locale, className }: ToolCardProps) {
             {tool.title}
           </h3>
           <span className={cn('inline-block rounded-full px-2.5 py-0.5 text-xs font-medium', pricingColors[tool.pricing])}>
-            {tool.pricing === 'free' ? 'Free' : tool.pricing === 'paid' ? 'Paid' : 'Freemium'}
+            {t.tools[tool.pricing]}
           </span>
         </div>
       </div>

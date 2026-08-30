@@ -12,7 +12,7 @@ export interface Tool {
   logo: string | null;
   description: string;
   affiliateLink: string;
-  pricing: 'free' | 'paid' | 'freemium';
+  pricing: 'free' | 'paid' | 'freemium' | 'source-available';
   category: string;
   tags: string[];
   content: string;
@@ -104,7 +104,7 @@ export async function getToolsByTag(tag: string, locale: Locale = 'en'): Promise
 }
 
 // Filter tools by pricing
-export async function getToolsByPricing(pricing: 'free' | 'paid' | 'freemium', locale: Locale = 'en'): Promise<Tool[]> {
+export async function getToolsByPricing(pricing: Tool['pricing'], locale: Locale = 'en'): Promise<Tool[]> {
   const allTools = await getAllTools(locale);
   return allTools.filter((tool) => tool.pricing === pricing);
 }

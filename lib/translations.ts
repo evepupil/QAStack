@@ -20,6 +20,7 @@ export const translations = {
       free: 'Free',
       paid: 'Paid',
       freemium: 'Freemium',
+      'source-available': 'Source available',
     },
     search: {
       placeholder: 'Search tools and articles...',
@@ -58,6 +59,7 @@ export const translations = {
       free: '免费',
       paid: '付费',
       freemium: '免费增值',
+      'source-available': '源码可用',
     },
     search: {
       placeholder: '搜索工具和文章...',

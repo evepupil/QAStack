@@ -1377,5 +1377,20 @@
       "AI洞察",
       "性能"
     ]
+  },
+  {
+    "slug": "agent-qa",
+    "title": "Agent QA",
+    "logo": "https://github.com/vostride.png",
+    "affiliateLink": "https://github.com/vostride/agent-qa",
+    "pricing": "source-available",
+    "category": "web-automation",
+    "description": "面向 Web、移动端和桌面应用的 AI 测试代理，可按自然语言目标执行 QA 流程并生成可复核的步骤、截图和结果。源码采用 FSL-1.1-ALv2，每个版本发布两年后转换为 Apache-2.0。Agent QA 在许可证允许范围内不收取软件使用费，配置的服务提供商可能另行收费。",
+    "tags": [
+      "AI测试",
+      "端到端测试",
+      "移动测试",
+      "测试报告"
+    ]
   }
 ]

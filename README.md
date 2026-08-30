@@ -58,7 +58,7 @@ npm run dev
      - Logo: Upload a logo image
      - Description: Short description (shown on cards)
      - Affiliate Link: URL to the tool's website
-     - Pricing: Select Free, Paid, or Freemium
+     - Pricing: Select Free, Paid, Freemium, or Source available
      - Tags: Select relevant tags
      - Content: Write detailed content in MDX format
    - Click "Save"
@@ -112,7 +112,7 @@ QAStack/
 - **logo**: Image
 - **description**: Text (multiline)
 - **affiliateLink**: URL
-- **pricing**: Select (Free, Paid, Freemium)
+- **pricing**: Select (Free, Paid, Freemium, Source available)
 - **tags**: Multiselect (Automation, API Testing, UI Testing, etc.)
 - **content**: MDX (rich content)
 
